@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#fff4f2">
+  <meta name="description" content="Temukan resep masakan favoritmu di ResepKu, lengkap dengan bahan dan langkah memasak.">
+  <title>ResepKu — Resep Masakan Favoritmu</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+ <link rel="stylesheet" href="style.css?v=2">
+ <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@3.19.0/dist/tabler-icons.min.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <nav class="navbar page-width" aria-label="Navigasi utama">
+      <a class="brand" href="./" aria-label="ResepKu, Beranda">
+        <span class="brand-icon" aria-hidden="true"><svg viewBox="0 0 48 48" focusable="false"><path d="M12 27a8 8 0 0 1-1-15.9A11 11 0 0 1 31.7 9a9 9 0 0 1 3.2 17.4V38H13V27m0 4h22m-18 7v-8m8 8v-8m8 8v-8M8 8 5 5m35 3 3-3M4 17H1m43 0h3"/></svg></span>
+        <span>ResepKu</span>
+      </a>
+      <div class="nav-links">
+        <a class="nav-link active" href="./" aria-current="page"><span aria-hidden="true">⌂</span> Beranda</a>
+        <a class="nav-link" href="#kategori"><span aria-hidden="true">▦</span> Kategori</a>
+        <a class="nav-link" href="?halaman=tentang"><span aria-hidden="true">●</span> Tentang</a>
+      </div>
+      <button class="menu-toggle" type="button" aria-label="Buka menu" aria-expanded="false">☰</button>
+    </nav>
+  </header>
+
+  <main id="app">
+    <section class="hero">
+      <div class="hero-decor decor-left" aria-hidden="true"></div>
+      <div class="hero-content page-width">
+        <div class="hero-copy">
+          <p class="eyebrow">Dapur jadi lebih seru</p>
+          <h1>Temukan Resep Masakan<br>Favoritmu!</h1>
+          <p class="hero-description">Berbagai resep masakan lezat dan mudah dibuat,<br class="desktop-break"> untuk hidangan sehari-hari.</p>
+          <form class="search-form" role="search">
+            <label class="sr-only" for="recipe-search">Cari resep makanan</label>
+            <span class="search-icon" aria-hidden="true"></span>
+            <input id="recipe-search" type="search" placeholder="Cari resep makanan..." autocomplete="off">
+            <button type="submit">Cari</button>
+          </form>
+        </div>
+        <div class="hero-art" aria-hidden="true">
+          <span class="hero-heart heart-one">♡</span>
+          <span class="hero-heart heart-two">♡</span>
+          <img src="https://images.unsplash.com/photo-1603133872878-684f208fb84b?auto=format&amp;fit=crop&amp;w=1000&amp;q=85" alt="">
+        </div>
+      </div>
+    </section>
+
+    <div class="page-width home-content">
+      <section class="category-section" id="kategori">
+        <div class="section-heading">
+          <h2>Kategori Resep</h2>
+          <button class="text-button" type="button" data-show-all>Lihat Semua <span aria-hidden="true">→</span></button>
+        </div>
+        <div class="category-list" id="category-list" aria-label="Pilih kategori"></div>
+      </section>
+
+      <section class="recipe-section" id="resep">
+        <div class="section-heading">
+          <h2 id="recipe-heading">Resep Populer</h2>
+          <button class="text-button" type="button" data-show-all>Lihat Semua <span aria-hidden="true">→</span></button>
+        </div>
+        <p class="results-message" id="results-message" aria-live="polite"></p>
+        <div class="recipe-grid" id="recipe-grid"></div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner page-width">
+      <a class="brand footer-brand" href="./"><span class="brand-icon" aria-hidden="true"><svg viewBox="0 0 48 48" focusable="false"><path d="M12 27a8 8 0 0 1-1-15.9A11 11 0 0 1 31.7 9a9 9 0 0 1 3.2 17.4V38H13V27m0 4h22m-18 7v-8m8 8v-8m8 8v-8M8 8 5 5m35 3 3-3M4 17H1m43 0h3"/></svg></span><span>ResepKu</span></a>
+      <span class="footer-divider" aria-hidden="true"></span>
+      <p>Masak lebih mudah, hidup lebih nikmat <span aria-hidden="true">♡</span></p>
+      <span class="footer-leaf" aria-hidden="true">❧</span>
+    </div>
+  </footer>
+  <noscript>Aktifkan JavaScript untuk melihat resep-resep ResepKu.</noscript>
+</body>
+</html>
